@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <!-- Define que estamos utilizando HTML5 -->
+    <meta charset="UTF-8">
+
+    <!-- Permite que la página se adapte a celulares, tablets y computadoras -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparecerá en la pestaña del navegador -->
+    <title>AeroVía | Viaja más lejos</title>
+
+    <!-- Conexión con nuestra hoja de estilos CSS externa -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+    <!-- =====================================================
+         BARRA SUPERIOR
+         ===================================================== -->
+
+    <div class="barra-superior">
+
+        <div class="barra-contenido">
+
+            <span>🌐 Español (ES)</span>
+
+            <a href="#ayuda">❔ Centro de ayuda</a>
+
+            <div class="barra-derecha">
+
+                <a href="#viaje">Gestiona tu viaje</a>
+
+                <a href="#contacto">♙ Iniciar sesión / Registrarse</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         ENCABEZADO Y MENÚ PRINCIPAL
+         ===================================================== -->
+
+    <header class="encabezado">
+
+        <div class="logo">
+
+            <div class="logo-icono">
+                ✈
+            </div>
+
+            <div>
+                <h1>AeroVía</h1>
+                <span>AIRLINES</span>
+            </div>
+
+        </div>
+
+
+        <nav class="menu">
+
+            <ul>
+
+                <li>
+                    <a href="#reservar">Reservar</a>
+                </li>
+
+                <li>
+                    <a href="#ofertas">Ofertas</a>
+                </li>
+
+                <li>
+                    <a href="#destinos">Destinos</a>
+                </li>
+
+                <li>
+                    <a href="#experiencia">Experiencia</a>
+                </li>
+
+                <li>
+                    <a href="#club">AeroVía Club</a>
+                </li>
+
+                <li>
+                    <a href="#empresa">Empresa</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         CONTENIDO PRINCIPAL
+         ===================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO / PORTADA
+             ================================================= -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-contenido">
+
+                <h2>
+                    VIAJA MÁS LEJOS,<br>
+                    VIVE MÁS EXPERIENCIAS
+                </h2>
+
+                <p>
+                    Conectamos destinos, unimos personas.<br>
+                    Tu próximo viaje comienza aquí.
+                </p>
+
+                <a href="#destinos" class="boton-hero">
+                    Descubre más
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             BUSCADOR DE VUELOS
+             ================================================= -->
+
+        <section class="buscador" id="reservar">
+
+            <!-- Menú lateral -->
+
+            <aside class="buscador-menu">
+
+                <a href="#reservar" class="opcion-activa">
+                    ✈️
+                    <span>Vuelos</span>
+                </a>
+
+                <a href="#hoteles">
+                    🛏️
+                    <span>Hoteles</span>
+                </a>
+
+                <a href="#autos">
+                    🚗
+                    <span>Autos</span>
+                </a>
+
+            </aside>
+
+
+            <!-- Contenido del buscador -->
+
+            <div class="buscador-contenido">
+
+                <!-- Tipo de viaje -->
+
+                <div class="tipo-viaje">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="tipo-viaje"
+                            value="ida-vuelta"
+                            checked
+                        >
+                        Ida y vuelta
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="tipo-viaje"
+                            value="solo-ida"
+                        >
+                        Solo ida
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="tipo-viaje"
+                            value="multi-destino"
+                        >
+                        Multi-destino
+                    </label>
+
+                </div>
+
+
+                <!-- Datos del vuelo -->
+
+                <form class="formulario-vuelo">
+
+                    <div class="campo-vuelo">
+
+                        <label for="origen">
+                            Desde
+                        </label>
+
+                        <input
+                            type="text"
+                            id="origen"
+                            name="origen"
+                            placeholder="MGA"
+                            required
+                        >
+
+                        <small>Managua</small>
+
+                    </div>
+
+
+                    <div class="intercambiar">
+                        ⇄
+                    </div>
+
+
+                    <div class="campo-vuelo">
+
+                        <label for="destino-vuelo">
+                            Hacia
+                        </label>
+
+                        <input
+                            type="text"
+                            id="destino-vuelo"
+                            name="destino"
+                            placeholder="MIA"
+                            required
+                        >
+
+                        <small>Miami</small>
+
+                    </div>
+
+
+                    <div class="campo-vuelo">
+
+                        <label for="salida">
+                            Salida
+                        </label>
+
+                        <input
+                            type="date"
+                            id="salida"
+                            name="salida"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="campo-vuelo">
+
+                        <label for="regreso">
+                            Regreso
+                        </label>
+
+                        <input
+                            type="date"
+                            id="regreso"
+                            name="regreso"
+                        >
+
+                    </div>
+
+
+                    <div class="campo-vuelo">
+
+                        <label for="pasajeros">
+                            Pasajeros
+                        </label>
+
+                        <select id="pasajeros" name="pasajeros">
+
+                            <option value="1">
+                                1 pasajero
+                            </option>
+
+                            <option value="2">
+                                2 pasajeros
+                            </option>
+
+                            <option value="3">
+                                3 pasajeros
+                            </option>
+
+                            <option value="4">
+                                4 pasajeros
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo-vuelo">
+
+                        <label for="clase">
+                            Clase
+                        </label>
+
+                        <select id="clase" name="clase">
+
+                            <option value="economica">
+                                Económica
+                            </option>
+
+                            <option value="ejecutiva">
+                                Ejecutiva
+                            </option>
+
+                            <option value="primera">
+                                Primera clase
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <button type="submit" class="boton-buscar">
+                        Buscar vuelos
+                    </button>
+
+                </form>
+
+
+                <!-- Mensaje de seguridad -->
+
+                <div class="seguridad">
+
+                    🛡️
+                    <strong>Pago seguro</strong>
+
+                    <span>|</span>
+
+                    <strong>Mejor precio garantizado</strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             BENEFICIOS
+             ================================================= -->
+
+        <section class="beneficios">
+
+            <article class="beneficio">
+
+                <div class="beneficio-icono">
+                    ♿
+                </div>
+
+                <div>
+                    <h3>Comodidad</h3>
+
+                    <p>
+                        Asientos espaciosos<br>
+                        y más espacio para tus piernas.
+                    </p>
+                </div>
+
+            </article>
+
+
+            <article class="beneficio">
+
+                <div class="beneficio-icono">
+                    🛡️
+                </div>
+
+                <div>
+                    <h3>Seguridad</h3>
+
+                    <p>
+                        Tu seguridad es nuestra
+                        prioridad.
+                    </p>
+                </div>
+
+            </article>
+
+
+            <article class="beneficio">
+
+                <div class="beneficio-icono">
+                    🧳
+                </div>
+
+                <div>
+                    <h3>Equipaje incluido</h3>
+
+                    <p>
+                        En todas nuestras
+                        tarifas.
+                    </p>
+                </div>
+
+            </article>
+
+
+            <article class="beneficio">
+
+                <div class="beneficio-icono">
+                    ◷
+                </div>
+
+                <div>
+                    <h3>Flexibilidad</h3>
+
+                    <p>
+                        Cambia tu vuelo
+                        fácil y rapido.
+                    </p>
+                </div>
+
+            </article>
+
+
+            <article class="beneficio">
+
+                <div class="beneficio-icono">
+                    🎧
+                </div>
+
+                <div>
+                    <h3>Atención 24/7</h3>
+
+                    <p>
+                        Estamos para
+                        ayudarte.
+                    </p>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- DESTINOS POPULARES -->
+
+        <section class="destinos seccion" id="destinos">
+
+            <div class="titulo-seccion">
+
+                <div>
+
+                    <h2>Destinos populares</h2>
+
+                    <p>
+                        Descubre lugares increíbles con AeroVía.
+                    </p>
+
+                </div>
+
+                <a href="#todos-destinos">
+                    Ver todos los destinos →
+                </a>
+
+            </div>
+
+
+            <!-- Tarjetas de destinos -->
+
+            <div class="destinos-contenedor">
+
+
+                <!-- Miami -->
+
+                <article class="tarjeta-destino">
+
+                    <img
+                        src="imagenes/Miami.png"
+                        alt="Ciudad de Miami"
+                    >
+
+                    <div class="informacion-destino">
+
+                        <h3>Miami</h3>
+
+                        <p>Estados Unidos</p>
+
+                        <div class="precio">
+
+                            <span>Desde</span>
+
+                            <strong>USD 278</strong>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- París -->
+
+                <article class="tarjeta-destino">
+
+                    <img
+                        src="imagenes/Paris.png"
+                        alt="Ciudad de París"
+                    >
+
+                    <div class="informacion-destino">
+
+                        <h3>París</h3>
+
+                        <p>Francia</p>
+
+                        <div class="precio">
+
+                            <span>Desde</span>
+
+                            <strong>USD 650</strong>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Nueva York -->
+
+                <article class="tarjeta-destino">
+
+                    <img
+                        src="imagenes/New York.png"
+                        alt="Ciudad de Nueva York"
+                    >
+
+                    <div class="informacion-destino">
+
+                        <h3>Nueva York</h3>
+
+                        <p>Estados Unidos</p>
+
+                        <div class="precio">
+
+                            <span>Desde</span>
+
+                            <strong>USD 320</strong>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Madrid -->
+
+                <article class="tarjeta-destino">
+
+                    <img
+                        src="imagenes/Madrid.png"
+                        alt="Ciudad de Madrid"
+                    >
+
+                    <div class="informacion-destino">
+
+                        <h3>Madrid</h3>
+
+                        <p>España</p>
+
+                        <div class="precio">
+
+                            <span>Desde</span>
+
+                            <strong>USD 580</strong>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Cancún -->
+
+                <article class="tarjeta-destino">
+
+                    <img
+                        src="imagenes/Cancun.png"
+                        alt="Playa de Cancún"
+                    >
+
+                    <div class="informacion-destino">
+
+                        <h3>Cancún</h3>
+
+                        <p>México</p>
+
+                        <div class="precio">
+
+                            <span>Desde</span>
+
+                            <strong>USD 310</strong>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             EXPERIENCIA AEROVÍA
+             ================================================= -->
+
+        <section class="experiencia seccion" id="experiencia">
+
+            <div class="experiencia-contenido">
+
+                <div class="experiencia-imagen">
+
+                    <img
+                        src="imagenes/Dentro del avion.png"
+                        alt="Experiencia de viaje AeroVía"
+                    >
+
+                </div>
+
+
+                <div class="experiencia-texto">
+
+                    <h2>
+                        Una experiencia pensada para ti
+                    </h2>
+
+                    <p>
+                        En AeroVía queremos que tu viaje comience
+                        desde el momento en que realizas tu reserva.
+                    </p>
+
+                    <p>
+                        Disfruta de comodidad, seguridad y atención
+                        durante todo tu recorrido.
+                    </p>
+
+                    <a href="#contacto" class="boton">
+                        Conoce nuestra experiencia
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             SOBRE LA EMPRESA
+             ================================================= -->
+
+        <section class="empresa seccion" id="empresa">
+
+            <h2>Sobre AeroVía</h2>
+
+            <!-- Esta imagen se utilizará posteriormente con FLOAT -->
+
+            <img
+                src="imagenes/aerovia.png"
+                alt="Avión AeroVía"
+                class="imagen-flotante"
+            >
+
+            <p>
+                AeroVía es una aerolínea ficticia creada para este
+                proyecto académico de HTML5 y CSS3.
+            </p>
+
+            <p>
+                Nuestra misión es conectar personas con diferentes
+                destinos y ofrecer una experiencia de viaje cómoda,
+                segura y accesible.
+            </p>
+
+            <p>
+                Trabajamos para que cada viaje sea una experiencia
+                que nuestros pasajeros puedan recordar.
+            </p>
+
+        </section>
+
+
+        <!-- =================================================
+             FORMULARIO DE CONTACTO
+             ================================================= -->
+
+        <section class="contacto seccion" id="contacto">
+
+            <div class="contacto-contenido">
+
+                <div class="contacto-texto">
+
+                    <h2>¿Necesitas ayuda?</h2>
+
+                    <p>
+                        Déjanos tus datos y nuestro equipo se pondrá
+                        en contacto contigo.
+                    </p>
+
+                    <p>
+                        También puedes consultar información sobre
+                        destinos, vuelos y servicios.
+                    </p>
+
+                </div>
+
+
+                <form class="formulario-contacto">
+
+                    <h3>Contáctanos</h3>
+
+
+                    <label for="nombre">
+                        Nombre completo
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Escribe tu nombre"
+                        required
+                    >
+
+
+                    <label for="correo">
+                        Correo electrónico
+                    </label>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="ejemplo@correo.com"
+                        required
+                    >
+
+
+                    <label for="telefono">
+                        Teléfono
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        placeholder="8888-8888"
+                    >
+
+
+                    <label for="consulta">
+                        Tipo de consulta
+                    </label>
+
+                    <select id="consulta" name="consulta">
+
+                        <option value="">
+                            Selecciona una opción
+                        </option>
+
+                        <option value="vuelos">
+                            Información sobre vuelos
+                        </option>
+
+                        <option value="destinos">
+                            Información sobre destinos
+                        </option>
+
+                        <option value="reservacion">
+                            Reservaciones
+                        </option>
+
+                        <option value="otro">
+                            Otra consulta
+                        </option>
+
+                    </select>
+
+
+                    <label for="mensaje">
+                        Mensaje
+                    </label>
+
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="5"
+                        placeholder="Escribe tu mensaje..."
+                    ></textarea>
+
+
+                    <input
+                        type="submit"
+                        value="Enviar mensaje"
+                    >
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+         ===================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-contenido">
+
+
+            <!-- Información de AeroVía -->
+
+            <div class="footer-columna marca-footer">
+
+                <div class="logo-footer">
+
+                    <strong>AeroVía</strong>
+
+                    <span>AIRLINES</span>
+
+                </div>
+
+                <p>
+                    Conectamos destinos,<br>
+                    unimos personas.
+                </p>
+
+                <div class="redes">
+
+                    <a href="#" aria-label="Facebook">
+                        f
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        ◎
+                    </a>
+
+                    <a href="#" aria-label="X">
+                        X
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        ▶
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Información -->
+
+            <div class="footer-columna">
+
+                <h3>Información</h3>
+
+                <a href="#empresa">
+                    Sobre nosotros
+                </a>
+
+                <a href="#noticias">
+                    Noticias
+                </a>
+
+                <a href="#empresa">
+                    Relaciones con inversores
+                </a>
+
+                <a href="#empresa">
+                    Trabaja con nosotros
+                </a>
+
+            </div>
+
+
+            <!-- Ayuda -->
+
+            <div class="footer-columna" id="ayuda">
+
+                <h3>Ayuda</h3>
+
+                <a href="#ayuda">
+                    Centro de ayuda
+                </a>
+
+                <a href="#equipaje">
+                    Equipaje
+                </a>
+
+                <a href="#preguntas">
+                    Preguntas frecuentes
+                </a>
+
+                <a href="#reembolsos">
+                    Reembolsos
+                </a>
+
+            </div>
+
+
+            <!-- Servicios -->
+
+            <div class="footer-columna">
+
+                <h3>Servicios</h3>
+
+                <a href="#club">
+                    AeroVía Club
+                </a>
+
+                <a href="#viaje">
+                    Gestiona tu viaje
+                </a>
+
+                <a href="#checkin">
+                    Check-in
+                </a>
+
+                <a href="#estado">
+                    Estado de vuelos
+                </a>
+
+            </div>
+
+
+            <!-- Aplicación -->
+
+            <div class="footer-columna">
+
+                <h3>Descarga nuestra app</h3>
+
+                <div class="app">
+
+                    <a href="#">
+                         App Store
+                    </a>
+
+                    <a href="#">
+                        ▶ Google Play 
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Parte inferior -->
+
+        <div class="footer-inferior">
+
+            <p>
+                © 2026 AeroVía Airlines. Todos los derechos reservados.
+                
+                © Alexandra Garcia
+            </p>
+            
+            <div>
+
+                <a href="#">
+                    Términos y condiciones
+                </a>
+
+                <a href="#">
+                    Privacidad
+                </a>
+
+                <a href="#">
+                    Política de cookies
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
